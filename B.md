@@ -1,1 +1,1 @@
-# B
+# [B](https://github.com/sinisa632/index/wiki/b)
